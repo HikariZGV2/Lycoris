@@ -175,7 +175,7 @@
 
   // Load emscripten-generated JS
   var script = document.createElement('script');
-  script.src = './terminal.js';
+  script.src = '/static/js/terminal.js';
   script.onload = function() {
     // Module is now available
   };
