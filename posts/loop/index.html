@@ -17,6 +17,7 @@
   <link rel='stylesheet' href='https://unpkg.com/ress/dist/ress.min.css'>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jQuery.mmenu/8.5.10/mmenu.min.css">
   <link rel="stylesheet" href="https://delectus.morixhikari.my.id/style.css">
+  <link rel="stylesheet" href="https://delectus.morixhikari.my.id/css/terminal.css?h=38b6c03e88084ff61ab7">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
 
   
@@ -185,7 +186,8 @@
         </div>
     </div>
     
-    <div class="term-window" role="group" aria-label="interactive terminal">
+    
+<div class="term-window" role="group" aria-label="interactive terminal">
   <div class="term-bar">Mori@LycorisRadiata: ~</div>
   <div class="term-screen">
     <div class="term-out">loop.md</div>
@@ -196,7 +198,7 @@
     <input type="text" class="term-input" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="terminal command" disabled />
   </div>
 </div>
-<div class="mp-window" role="group" aria-label="media player" data-autoplay="true">
+<div class="mp-window" role="group" aria-label="media player" data-autoplay="true" data-desc="a loop you want to break out of.">
   <div class="mp-bar">
     <span class="mp-ico">&gt;&gt;</span>
     <span class="mp-title">loop.ogg</span>
@@ -214,10 +216,10 @@
       <span class="mp-grow"></span>
       <span class="mp-vol">vol 80%</span>
     </div>
-    <audio class="mp-audio" preload="metadata" data-dur="134.1" src="/music/loop.ogg"></audio>
+    <audio class="mp-audio" preload="metadata" data-dur="134.1" src="https://delectus.morixhikari.my.id/music/loop.ogg"></audio>
   </div>
 </div>
-<p class="term-hint">Type <code>help</code>, then press <kbd>Enter</kbd>.</p>
+<p class="term-hint">Type <code>help</code>, then press <kbd>Enter</kbd>. Try <code>ls</code>, <code>cat Blog/*.md | grep -i amor</code>, <kbd>Tab</kbd>, <kbd>&uarr;</kbd>.</p>
 
   </main>
 </article>
@@ -370,8 +372,7 @@
   </script>
 
   <script src="//instant.page/5.1.0" type="module" integrity="sha384-by67kQnR+pyfy8yWP4kPO12fHKRLHZPfEsiSXR8u2IKcTdxD805MGUXBzVPnkLHw"></script>
-  <script src="/static/js/terminal.js"></script>
-  <script src="/static/js/terminal-wasm.js"></script>
+  <script defer src="/static/js/terminal.js"></script>
 </body>
 
 </html>
