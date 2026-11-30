@@ -5,8 +5,17 @@
 	<link href="https://delectus.morixhikari.my.id/atom.xml" rel="self" type="application/atom+xml"/>
 	<link href="https://delectus.morixhikari.my.id/"/>
 	<generator uri="https://www.getzola.org/">Zola</generator>
-	<updated>2026-11-28T00:00:00+0000</updated>
+	<updated>2026-11-30T00:00:00+0000</updated>
 	<id>https://delectus.morixhikari.my.id/atom.xml</id>
+	<entry xml:lang="en">
+		<title>Mantan Kekasihku</title>
+		<published>2026-11-30T00:00:00+0000</published>
+		<updated>2026-11-30T00:00:00+0000</updated>
+		<link href="https://delectus.morixhikari.my.id/posts/mantan-kemasihku/" type="text/html"/>
+		<id>https://delectus.morixhikari.my.id/posts/mantan-kemasihku/</id>
+		<summary>Walaupun kita sudah tidak bisa berkomunikasi lagi, kamu pasti tahu aku berada di mana.</summary>
+		
+	</entry>
 	<entry xml:lang="en">
 		<title>Melepaskan</title>
 		<published>2026-11-28T00:00:00+0000</published>
