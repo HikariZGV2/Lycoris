@@ -7,6 +7,8 @@ description = "Walaupun kita sudah tidak bisa berkomunikasi lagi, kamu pasti tah
 tags = ["Curhatan", "Hidup", "Cinta"]
 +++
 
+{{ player(track="perkara tubu.ogg", dur="4:54", durS="294.5", trackDesc="Perkara Tubu") }}
+
 Walaupun kita sudah tidak bisa berkomunikasi lagi, kamu pasti tahu aku berada di mana.
 
 Iya, aku tahu. Di surga, bukan?
