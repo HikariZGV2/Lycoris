@@ -1,0 +1,13 @@
+{#- /terminal-fs.json — isi file .md dari content/ untuk filesystem virtual terminal.
+    Dipakai terminal.js: setiap entri jadi ~/Blog/<nama-file>.md (cat Blog/Waktu.md).
+    load_data(format="plain") membaca file .md ASLI (termasuk front matter), bukan HTML hasil render. -#}
+{%- set posts = get_section(path="posts/_index.md") -%}
+{"generator":"zola","files":[
+{%- for p in posts.pages -%}
+{%- set fname = p.relative_path | split(pat="/") | last -%}
+{%- set src = "content/" ~ p.relative_path -%}
+{%- set vpath = "Blog/" ~ fname -%}
+{"path":{{ vpath | json_encode | safe }},"raw":{{ load_data(path=src, format="plain") | json_encode | safe }}},
+{%- endfor -%}
+{"path":"Blog/about.md","raw":{{ load_data(path="content/about/index.md", format="plain") | json_encode | safe }}}
+]}

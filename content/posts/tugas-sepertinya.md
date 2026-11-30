@@ -3,16 +3,15 @@ title = "Tugas Sepertinya"
 date = 2026-08-04
 draft = false
 description = "Service Jaringan Komputer"
-
 [taxonomies]
 tags = ["Curhatan", "Learn", "Tech", "Literature"]
 +++
 
-{{ terminal(show="5") }}
+{% terminal(track="loop.ogg", dur="2:14", durS="134.1", trackDesc="Service Jaringan Komputer") %}
 --- 01-jujur.md
 Jujur, selama pembuatan blog ini baru pertama kalinya saya bahas tentang soal jaringan komputer. Ya, kalau ditanya alasannya, kenapa disuruh guru, lebih tepatnya satu kelas diberikan tugas berupa merangkum materi yang dipelajari tadi di sekolah. Jujur, kalau saya kemungkinan bukan merangkum materi saja. Soalnya, kemungkinan di post kali ini saya akan bahas hari ini. Dikarenakan kalau saya merangkum doang, agak kurang. Seperti kalian tahu, kalau saya di blog ini lebih ke keluh kesah dan menceritakan hiruk pikuk kehidupan saya, atau isi kepala saya yang kadang susah dia ajak kompromi sebelum tidur. Jadi saya curahkan isi hati saya dan kepala saya di blog ini. Kalau disuruh merangkum materi, kurang tepat bagi saya. Karena, kembali lagi, blog saya ini sudah dibangun dari cerita-cerita saya dan juga ada satu atau dua, sepertinya, yang mereview buku atau lagu. Okeii, mungkin saya akan menceritakan hari ini saya ngapain saja sebagai pelajar.
 --- 02-pagi.md
-Okeii, dimulai di pagi hari. Siklus itu terulang lagi. Saya bangun pagi, lalu sarapan, lalu berangkat sekolah. Saya kadang mikir siklus ini hampir mirip dengan yang diomongkan sama filsuf bernama Friedrich Nietzsche. Nietzsche dia pernah berkata, bayangkan setelah kalian mati, didatangi setan. Habis itu kalian ditawar untuk mengulangi hidup kalian lagi mulai dari bayi. Jadi kalian bakal ngerasakan kembali kebahagian, kesedihan, rasa kehilangan. Kalau kalian mengiyakan perkataan iblis itu, berarti kalian sudah mencintai takdir kalian. Kalau bisa dikatakan, amor fati. Kalau tidak, sebaliknya, kalian belum bisa menerima takdir kalian sendiri sebagai diri kalian sendiri.
+Okeii, dimulai di pagi hari. Siklus itu terulang lagi. Saya bangun pagi, lalu sarapan, lalu berangkat sekolah. Saya kadang mikir siklus ini hampir mirip dengan yang diomongkan sama filsuf bernama Friedrich Nietzsche. Nietzsche dia pernah berkata, bayangkan setelah kalian mati, didatangi setan. Habis itu kalian ditawar untuk mengulangi hidup kalian lagi mulai dari bayi. Jadi kalian bakal ngerasakan kembali kebahagian, kesedihan, rasa kehilangan. Kalau kalian mengiyakan perkataan iblis itu, berarti kalian sudah mencintai takdir kalian. Kalau tidak, sebaliknya, kalian belum bisa menerima takdir kalian sendiri sebagai diri kalian sendiri.
 --- 03-takdir.md
 Jujur, sebagai manusia saya menerima takdir saya apa adanya, malah mencintai takdir saya sendiri. Jadi, walaupun misalkan iblis itu mendatangi saya, saya akan jawab, "Iya, saya siap mengulangi kehidupan saya yang sangat saya cintai dan juga saya bangga menjadi diri saya."
 --- 04-sekolah.md
@@ -41,3 +40,4 @@ Setelah pelajaran itu, saya bersiap-siap untuk pulang dan juga di depan sekolah 
 Mungkin sampai situ sih kegiatan saya hari ini. Habis nulis blog ini, mungkin saya bermain game online favorit saya atau membaca buku novel saya. Sepertinya, atau bisa aja saya tidur. Mungkin saja lagi saya dengar lagu. Mungkin saja lagi. Sekali lagi, saya coding. Banyak sekali kemungkinan yang mungkin saya lakukan.
 --- 16-penutup.md
 Okeii, sampai sini saja blog saya. Btw, byee, see you next post!
+{% end %}
