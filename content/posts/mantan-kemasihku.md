@@ -1,5 +1,5 @@
 +++
-title = "Sisa Janji di Atas Langit"
+title = "Ingat"
 date = 2026-11-30
 draft = false
 description = "Walaupun kita sudah tidak bisa berkomunikasi lagi, kamu pasti tahu aku berada di mana."
