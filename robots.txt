@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 Allow: /
-Sitemap: https://delectus.morixhikari.my.id/sitemap.xml
+Sitemap: https://karin.morixhikari.my.id/sitemap.xml
