@@ -35,9 +35,9 @@
     {%- set lines = block | trim | split(pat="\n") -%}
     {%- set fname = lines | first | trim -%}
     {%- if fname != "" -%}
-      {%- set_global fnames = fnames + [fname] -%}
-      {%- set rest = lines[1:] | join(sep="\n") | trim -%}
-      {%- set_global ftexts = ftexts + [rest] -%}
+      {%- set_global fnames = fnames | concat(with=[fname]) -%}
+      {%- set rest = lines | slice(start=1) | join(sep="\n") | trim -%}
+      {%- set_global ftexts = ftexts | concat(with=[rest]) -%}
     {%- endif -%}
   {%- endfor -%}
 {%- else -%}
