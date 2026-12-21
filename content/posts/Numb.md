@@ -3,13 +3,31 @@ title = "Endless Repetition"
 date = 2026-03-20
 draft = false
 description = "Titik di mana rasa sakit udah nggak kerasa, karena nggak ada lagi yang bisa dirasa"
-
 [taxonomies]
 tags = ["Relationship", "Curhatan", "Hope", "Information", "Announcement"]
 +++
 
-{{ player(track="leave.ogg", dur="4:13", durS="253.3", design="3") }}
-
+<div class="mp-window mp-d3" role="group" aria-label="media player" data-autoplay="true">
+  <div class="mp-bar">
+    <span class="mp-ico">&gt;&gt;</span>
+    <span class="mp-title">leave.ogg</span>
+    <span class="mp-state">ready</span>
+    <span class="mp-grow"></span>
+    <button type="button" class="mp-btn" data-act="vol-down" aria-label="lower volume">[-]</button>
+    <button type="button" class="mp-btn" data-act="vol-up" aria-label="raise volume">[+]</button>
+    <button type="button" class="mp-btn" data-act="play" aria-label="play or pause">[&gt;]</button>
+    <button type="button" class="mp-btn" data-act="toggle" aria-label="expand or collapse">[v]</button>
+  </div>
+  <div class="mp-body" hidden>
+    <div class="mp-track"><div class="mp-fill"></div></div>
+    <div class="mp-meta">
+      <span class="mp-time">0:00 / 4:13</span>
+      <span class="mp-grow"></span>
+      <span class="mp-vol">vol 80%</span>
+    </div>
+    <audio class="mp-audio" preload="metadata" data-dur="253.3" src="/music/leave.ogg"></audio>
+  </div>
+</div>
 
 Masalah hidup aku cuma di situ-situ aja, kayak cerita klise yang diceritain berkali-kali sampai muak mendengarnya. Menurut aku, lebih baik aku nggak melakukan apapun yang berkaitan sama sosial karena setiap kenal sama orang baru, ada aja masalahnya. Bahkan teman terdekat aku dulu pun pernah punya masalah sama aku. Tapi ya bodoamat, sekarang kita udah berteman layaknya saudara kandung. Kadang memang agak nyebelin, tapi selama dia baik sama aku, nggak aku peduliin.
 

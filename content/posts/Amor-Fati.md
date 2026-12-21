@@ -3,13 +3,31 @@ title = "Amor Fati"
 date = 2026-06-17
 draft = false
 description = "Auh cape aku"
-
 [taxonomies]
 tags = ["Curhatan", "Hope"]
 +++
 
-{{ player(track="leave.ogg", dur="4:13", durS="253.3", design="1") }}
-
+<div class="mp-window mp-d1" role="group" aria-label="media player" data-autoplay="true">
+  <div class="mp-bar">
+    <span class="mp-ico">&gt;&gt;</span>
+    <span class="mp-title">leave.ogg</span>
+    <span class="mp-state">ready</span>
+    <span class="mp-grow"></span>
+    <button type="button" class="mp-btn" data-act="vol-down" aria-label="lower volume">[-]</button>
+    <button type="button" class="mp-btn" data-act="vol-up" aria-label="raise volume">[+]</button>
+    <button type="button" class="mp-btn" data-act="play" aria-label="play or pause">[&gt;]</button>
+    <button type="button" class="mp-btn" data-act="toggle" aria-label="expand or collapse">[v]</button>
+  </div>
+  <div class="mp-body" hidden>
+    <div class="mp-track"><div class="mp-fill"></div></div>
+    <div class="mp-meta">
+      <span class="mp-time">0:00 / 4:13</span>
+      <span class="mp-grow"></span>
+      <span class="mp-vol">vol 80%</span>
+    </div>
+    <audio class="mp-audio" preload="metadata" data-dur="253.3" src="/music/leave.ogg"></audio>
+  </div>
+</div>
 
 Berharap kepada sesuatu hal yang tidak pasti seperti kamu naik perahu bolong berdiameter 1 cm. Kedengarannya kecil sampai kau coba menaiki perahu itu, dan kamu bakal mengira dengan perahu itu kamu bakal sampai tujuan. Padahal perahu itu sendiri yang membuatmu tenggelam perlahan sampai di titik kamu sudah ada di dasar laut.
 

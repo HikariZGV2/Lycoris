@@ -3,13 +3,31 @@ title = "Bumi Pasundan"
 date = 2026-07-02
 draft = false
 description = "Bumi Pasundan lahir ketika Tuhan sedang tersenyum."
-
 [taxonomies]
 tags = ["Curhatan", "Relationship"]
 +++
 
-{{ player(track="Dream_Sweet_in_Sea_Major.ogg", dur="7:00", durS="420.0", design="1") }}
-
+<div class="mp-window mp-d1" role="group" aria-label="media player" data-autoplay="true">
+  <div class="mp-bar">
+    <span class="mp-ico">&gt;&gt;</span>
+    <span class="mp-title">Dream_Sweet_in_Sea_Major.ogg</span>
+    <span class="mp-state">ready</span>
+    <span class="mp-grow"></span>
+    <button type="button" class="mp-btn" data-act="vol-down" aria-label="lower volume">[-]</button>
+    <button type="button" class="mp-btn" data-act="vol-up" aria-label="raise volume">[+]</button>
+    <button type="button" class="mp-btn" data-act="play" aria-label="play or pause">[&gt;]</button>
+    <button type="button" class="mp-btn" data-act="toggle" aria-label="expand or collapse">[v]</button>
+  </div>
+  <div class="mp-body" hidden>
+    <div class="mp-track"><div class="mp-fill"></div></div>
+    <div class="mp-meta">
+      <span class="mp-time">0:00 / 7:00</span>
+      <span class="mp-grow"></span>
+      <span class="mp-vol">vol 80%</span>
+    </div>
+    <audio class="mp-audio" preload="metadata" data-dur="420.0" src="/music/Dream_Sweet_in_Sea_Major.ogg"></audio>
+  </div>
+</div>
 
 Di antara berita-berita politik yang tersebar di media, jujur sudah cukup membuatku ingin mencabut kewarganegaraanku sebagai orang Indonesia. Rasanya yang diurus cuma Pulau Jawa saja, sedangkan pulau-pulau lain seperti dianaktirikan, apalagi Papua, bahkan seperti anak pungut hitungannya.
 

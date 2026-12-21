@@ -7,7 +7,27 @@ description = "g++ new_me.cpp -o main"
 tags = ["Curhatan"]
 +++
 
-{{ player(track="missing_textures.ogg", dur="3:09", durS="190.0", design="4") }}
+<div class="mp-window mp-d4" role="group" aria-label="media player" data-autoplay="true">
+  <div class="mp-bar">
+    <span class="mp-ico">&gt;&gt;</span>
+    <span class="mp-title">missing_textures.ogg</span>
+    <span class="mp-state">ready</span>
+    <span class="mp-grow"></span>
+    <button type="button" class="mp-btn" data-act="vol-down" aria-label="lower volume">[-]</button>
+    <button type="button" class="mp-btn" data-act="vol-up" aria-label="raise volume">[+]</button>
+    <button type="button" class="mp-btn" data-act="play" aria-label="play or pause">[&gt;]</button>
+    <button type="button" class="mp-btn" data-act="toggle" aria-label="expand or collapse">[v]</button>
+  </div>
+  <div class="mp-body" hidden>
+    <div class="mp-track"><div class="mp-fill"></div></div>
+    <div class="mp-meta">
+      <span class="mp-time">0:00 / 3:09</span>
+      <span class="mp-grow"></span>
+      <span class="mp-vol">vol 80%</span>
+    </div>
+    <audio class="mp-audio" preload="metadata" data-dur="190.0" src="/music/missing_textures.ogg"></audio>
+  </div>
+</div>
 
 Aku mati lagi, tertidur di dalam kepala. Tidak ingin menjadi kepribadian ku itu lagi, aku bunuh dia. Singgah tidak bisa lagi mengambil alih tubuh ku lagi. Aku sangat membenci diri ku gara-gara dia. Jadi hari ini ku bunuh dia. Singgah tidak ada lagi, orang membenci ku lagi, dan juga orang-orang senang dengan diri ku yang baru.
 

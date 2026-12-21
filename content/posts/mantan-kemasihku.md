@@ -7,7 +7,27 @@ description = "Walaupun kita sudah tidak bisa berkomunikasi lagi, kamu pasti tah
 tags = ["Curhatan", "Hidup", "Cinta"]
 +++
 
-{{ player(track="Perkara_Tubuh.ogg", dur="4:54", durS="294.5", trackDesc="Perkara Tubu") }}
+<div class="mp-window mp-d1" role="group" aria-label="media player" data-autoplay="true">
+  <div class="mp-bar">
+    <span class="mp-ico">&gt;&gt;</span>
+    <span class="mp-title">Perkara_Tubuh.ogg</span>
+    <span class="mp-state">ready</span>
+    <span class="mp-grow"></span>
+    <button type="button" class="mp-btn" data-act="vol-down" aria-label="lower volume">[-]</button>
+    <button type="button" class="mp-btn" data-act="vol-up" aria-label="raise volume">[+]</button>
+    <button type="button" class="mp-btn" data-act="play" aria-label="play or pause">[&gt;]</button>
+    <button type="button" class="mp-btn" data-act="toggle" aria-label="expand or collapse">[v]</button>
+  </div>
+  <div class="mp-body" hidden>
+    <div class="mp-track"><div class="mp-fill"></div></div>
+    <div class="mp-meta">
+      <span class="mp-time">0:00 / 4:54</span>
+      <span class="mp-grow"></span>
+      <span class="mp-vol">vol 80%</span>
+    </div>
+    <audio class="mp-audio" preload="metadata" data-dur="294.5" src="/music/Perkara_Tubuh.ogg"></audio>
+  </div>
+</div>
 
 "Walaupun kita sudah tidak bisa berkomunikasi lagi, kamu pasti tahu aku berada di mana."
 

@@ -7,7 +7,28 @@ description = "apakah pilihanku benar"
 tags = ["Curhatan", "Sleepy", "Hope"]
 +++
 
-{{ player(track="mu.ogg", dur="2:38", durS="158.4", design="2") }}
+<div class="mp-window mp-d2" role="group" aria-label="media player" data-autoplay="true">
+  <div class="mp-bar">
+    <span class="mp-ico">&gt;&gt;</span>
+    <span class="mp-title">mu.ogg</span>
+    <span class="mp-state">ready</span>
+    <span class="mp-grow"></span>
+    <button type="button" class="mp-btn" data-act="vol-down" aria-label="lower volume">[-]</button>
+    <button type="button" class="mp-btn" data-act="vol-up" aria-label="raise volume">[+]</button>
+    <button type="button" class="mp-btn" data-act="play" aria-label="play or pause">[&gt;]</button>
+    <button type="button" class="mp-btn" data-act="toggle" aria-label="expand or collapse">[v]</button>
+  </div>
+  <div class="mp-body" hidden>
+    <div class="mp-track"><div class="mp-fill"></div></div>
+    <div class="mp-meta">
+      <span class="mp-time">0:00 / 2:38</span>
+      <span class="mp-grow"></span>
+      <span class="mp-vol">vol 80%</span>
+    </div>
+    <audio class="mp-audio" preload="metadata" data-dur="158.4" src="/music/mu.ogg"></audio>
+  </div>
+</div>
+
 Apakah pilihanku saat ini benar? Terkadang aku berpikir, ada kalanya apa yang kupilih bukan atas kehendakku sendiri, melainkan pengaruh dari orang lain. Misalnya, aku suka coding. Pasti ada pemicunya, kan? Nah, itu yang kumaksud. Jadi aku berpikir bahwa setiap kali aku memilih, ada pemicu yang diciptakan orang lain, sehingga pilihanku tidak seratus persen kehendakku. Mungkin yang lebih penting bukan dari mana pilihan itu berasal, melainkan apakah setelah kupikirkan, aku masih mau memilihnya.
 
 Jujur, kalau bisa memilih, aku mau jadi wanita. Kenapa? Selama jadi pria, aku tidak pernah mendapat perlakuan yang enak, mungkin karena aku sedikit berbeda dari mereka. Keinginanku menjadi wanita ini mungkin juga dipengaruhi lingkunganku, karena aku tidak pernah mendapat lingkungan yang bagus. Contohnya di sekolah. Selama di sekolah, aku tidak pernah merasa ada. Aku merasa sendirian terus dan tidak pernah merasa terkoneksi dengan orang-orang di sana. Aku juga merasa terputus dari realitas itu sendiri. Selama di sekolah, seolah-olah yang kulihat di depan mataku tidak nyata. Di luar sekolah pun kadang begitu. Aku tidak pernah merasa terkoneksi dengan teman-temanku. Aku merasa seperti tempat curhat mereka saja, dan mereka tidak tahu bagaimana keadaanku sekarang. Mereka tidak mau mendengar ceritaku.

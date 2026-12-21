@@ -3,13 +3,31 @@ title = "I'll Believe In Anything"
 date = 2026-06-08
 draft = false
 description = "Janji sama aku, ya, untuk terus melanjutkan hidup. Jangan tinggalkan aku sendirian. >_<"
-
 [taxonomies]
 tags = ["Curhatan", "Relationship"]
 +++
 
-{{ player(track="I_Believe_in_Anything.ogg", dur="4:36", durS="276.6", design="1") }}
-
+<div class="mp-window mp-d1" role="group" aria-label="media player" data-autoplay="true">
+  <div class="mp-bar">
+    <span class="mp-ico">&gt;&gt;</span>
+    <span class="mp-title">I_Believe_in_Anything.ogg</span>
+    <span class="mp-state">ready</span>
+    <span class="mp-grow"></span>
+    <button type="button" class="mp-btn" data-act="vol-down" aria-label="lower volume">[-]</button>
+    <button type="button" class="mp-btn" data-act="vol-up" aria-label="raise volume">[+]</button>
+    <button type="button" class="mp-btn" data-act="play" aria-label="play or pause">[&gt;]</button>
+    <button type="button" class="mp-btn" data-act="toggle" aria-label="expand or collapse">[v]</button>
+  </div>
+  <div class="mp-body" hidden>
+    <div class="mp-track"><div class="mp-fill"></div></div>
+    <div class="mp-meta">
+      <span class="mp-time">0:00 / 4:36</span>
+      <span class="mp-grow"></span>
+      <span class="mp-vol">vol 80%</span>
+    </div>
+    <audio class="mp-audio" preload="metadata" data-dur="276.6" src="/music/I_Believe_in_Anything.ogg"></audio>
+  </div>
+</div>
 
 Swiss dan Jepang, bukankah itu tempat yang ingin kita kunjungi, kan? Aku sudah tahu jawabanmu, pasti kamu jawab iya. Dan juga kita ingin kabur dari negara yang penuh dengan orang-orang hipokrit, dan pemerintahnya juga sama munafiknya dengan janji-janji palsunya.
 
