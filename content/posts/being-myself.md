@@ -7,6 +7,28 @@ description = "About gender identity, pronouns, and being true to myself."
 tags = ["Curhatan", "Hidup", "Identitas"]
 +++
 
+<div class="mp-window mp-d1" role="group" aria-label="media player" data-autoplay="true">
+  <div class="mp-bar">
+    <span class="mp-ico">&gt;&gt;</span>
+    <span class="mp-title">mu.ogg</span>
+    <span class="mp-state">ready</span>
+    <span class="mp-grow"></span>
+    <button type="button" class="mp-btn" data-act="vol-down" aria-label="lower volume">[-]</button>
+    <button type="button" class="mp-btn" data-act="vol-up" aria-label="raise volume">[+]</button>
+    <button type="button" class="mp-btn" data-act="play" aria-label="play or pause">[&gt;]</button>
+    <button type="button" class="mp-btn" data-act="toggle" aria-label="expand or collapse">[v]</button>
+  </div>
+  <div class="mp-body" hidden>
+    <div class="mp-track"><div class="mp-fill"></div></div>
+    <div class="mp-meta">
+      <span class="mp-time">0:00 / 2:38</span>
+      <span class="mp-grow"></span>
+      <span class="mp-vol">vol 80%</span>
+    </div>
+    <audio class="mp-audio" preload="metadata" data-dur="158.4" src="/music/mu.ogg"></audio>
+  </div>
+</div>
+
 Every time I look at my school uniform, I feel like I don't really belong here. It's almost as if the person wearing that uniform isn't really me. I look at it and wonder whether I truly belong in this place. Honestly, I've never really felt like I belong at this school or among its students.
 
 To be honest, I've never felt like a man either. I feel much more like a woman.
