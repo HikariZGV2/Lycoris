@@ -79,7 +79,7 @@
       case 'date': printOut(new Date().toString()); break;
       case 'motto': printOut('Amor fati.'); break;
       case 'clear': document.querySelector('.term-screen').innerHTML = ''; break;
-      case 'help': printOut('Tersedia: whoami, pwd, ls, cd, cat, touch, rm, echo, date, motto, neofetch, clear, exit, help'); break;
+      case 'help': printOut('Tersedia: whoami, pwd, ls, cd, cat, echo, date, motto, neofetch, clear, exit, help'); break;
       case 'neofetch': printOut('Mori@LycorisRadiata\nOS: a heart that keeps going\nShell: honest'); break;
       case 'exit': printOut('Tetap semangat.'); break;
       default: printOut('zsh: command not found: ' + name); break;
@@ -87,17 +87,18 @@
   }
 
   function cmdLs(args) {
-    const target = args.length ? normalize(args[0]) : cwd;
-    const node = FS_DATA[target];
-    if (!node) { printOut('ls: cannot access ' + args[0] + ': No such file or directory'); return; }
-    if (typeof node !== 'string') { printOut(node); return; }
-    printOut(node);
+    const names = Object.keys(FS_DATA).map(function(p) { return p.slice(1); }).sort();
+    if (!args.length) { printOut(names.join('  ')); return; }
+    const t = normalize(args[0]);
+    if (t === '/') printOut(names.join('  '));
+    else if (FS_DATA[t] !== undefined) printOut(args[0]);
+    else printOut('ls: cannot access ' + args[0] + ': No such file or directory');
   }
 
   function cmdCd(args) {
     if (!args.length) { cwd = '/'; return; }
     const t = normalize(args[0]);
-    if (FS_DATA[t] !== undefined || t === '/') { cwd = t; }
+    if (t === '/') { cwd = t; }
     else printOut('cd: ' + args[0] + ': No such directory');
   }
 
@@ -141,16 +142,37 @@
     if (!screen || !input) return;
 
     input.disabled = false;
-    input.focus();
+    // klik di area terminal = fokus ke input (tanpa bikin halaman loncat)
+    term.addEventListener('click', function() {
+      if (!String(window.getSelection())) input.focus({ preventScroll: true });
+    });
 
+    const history = [];
+    let pos = 0;
     input.addEventListener('keydown', function(e) {
       if (e.key === 'Enter') {
         e.preventDefault();
         const cmd = input.value;
         input.value = '';
+        if (cmd.trim()) history.push(cmd);
+        pos = history.length;
         run(cmd);
-      } else if (e.key === 'Tab') {
+        screen.scrollTop = screen.scrollHeight;
+      } else if (e.key === 'ArrowUp' || e.key === 'ArrowDown') {
         e.preventDefault();
+        pos = Math.max(0, Math.min(history.length, pos + (e.key === 'ArrowUp' ? -1 : 1)));
+        input.value = history[pos] || '';
+      } else if (e.key === 'Tab') {
+        const parts = input.value.split(' ');
+        const last = parts[parts.length - 1];
+        if (!last) return;
+        const hit = Object.keys(FS_DATA).map(function(p) { return p.slice(1); })
+          .filter(function(n) { return n.startsWith(last); });
+        if (hit.length === 1) {
+          e.preventDefault();
+          parts[parts.length - 1] = hit[0];
+          input.value = parts.join(' ');
+        }
       }
     });
   }
